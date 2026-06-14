@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "g": "minecraft:glass",
+    "s": "morelightsources:magnesite_shard"
+  },
+  "pattern": [
+    " s ",
+    "sgs",
+    " s "
+  ],
+  "result": {
+    "id": "morelightsources:magnesite_light_glass"
+  }
+}

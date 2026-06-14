@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "minecraft:cherry_leaves",
+    "l": "minecraft:lantern"
+  },
+  "pattern": [
+    "ccc",
+    "clc",
+    "ccc"
+  ],
+  "result": {
+    "id": "morelightsources:sakura_lantern"
+  }
+}

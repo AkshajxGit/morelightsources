@@ -1,0 +1,13 @@
+{
+  "variants":
+  {
+    "lit=true":
+    {
+      "model": "morelightsources:block/magnesium_brazier"
+    },
+    "lit=false":
+    {
+      "model": "morelightsources:block/brazier_off"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": "minecraft:bone",
+    "l": "minecraft:lantern"
+  },
+  "pattern": [
+    "bbb",
+    "blb",
+    "bbb"
+  ],
+  "result": {
+    "id": "morelightsources:spooky_lantern"
+  }
+}

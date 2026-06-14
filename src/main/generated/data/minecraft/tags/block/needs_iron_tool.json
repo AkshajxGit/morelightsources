@@ -1,0 +1,10 @@
+{
+  "values": [
+    "morelightsources:magnesium_ore",
+    "morelightsources:deepslate_magnesium_ore",
+    "morelightsources:magnesium_block",
+    "morelightsources:magnesite_block",
+    "morelightsources:budding_magnesite",
+    "morelightsources:magnesite_cluster"
+  ]
+}

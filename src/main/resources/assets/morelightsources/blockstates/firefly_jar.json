@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "morelightsources:block/firefly_jar" }
+  }
+}

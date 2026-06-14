@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "c": "#minecraft:soul_fire_base_blocks",
+    "i": "minecraft:iron_ingot",
+    "s": "#minecraft:stone_tool_materials"
+  },
+  "pattern": [
+    " i ",
+    "ici",
+    "sss"
+  ],
+  "result": {
+    "id": "morelightsources:soul_brazier"
+  }
+}

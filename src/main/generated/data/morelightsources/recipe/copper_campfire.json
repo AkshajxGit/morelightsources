@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "minecraft:copper_nugget",
+    "l": "#minecraft:logs_that_burn",
+    "s": "minecraft:stick"
+  },
+  "pattern": [
+    " s ",
+    "scs",
+    "lll"
+  ],
+  "result": {
+    "id": "morelightsources:copper_campfire"
+  }
+}

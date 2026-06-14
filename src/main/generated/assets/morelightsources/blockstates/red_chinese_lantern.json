@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "morelightsources:block/red_chinese_lantern"
+    },
+    "hanging=true": {
+      "model": "morelightsources:block/red_chinese_lantern_hanging"
+    }
+  }
+}

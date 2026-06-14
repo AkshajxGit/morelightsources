@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "morelightsources:block/ender_lantern"
+    },
+    "hanging=true": {
+      "model": "morelightsources:block/ender_lantern_hanging"
+    }
+  }
+}

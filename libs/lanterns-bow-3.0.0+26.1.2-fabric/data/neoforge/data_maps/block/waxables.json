@@ -1,0 +1,16 @@
+{
+  "values": {
+    "walllanterns:wall_copper_lantern": {
+      "waxed": "walllanterns:wall_waxed_copper_lantern"
+    },
+    "walllanterns:wall_exposed_copper_lantern": {
+      "waxed": "walllanterns:wall_waxed_exposed_copper_lantern"
+    },
+    "walllanterns:wall_weathered_copper_lantern": {
+      "waxed": "walllanterns:wall_waxed_weathered_copper_lantern"
+    },
+    "walllanterns:wall_oxidized_copper_lantern": {
+      "waxed": "walllanterns:wall_waxed_oxidized_copper_lantern"
+    }
+  }
+}

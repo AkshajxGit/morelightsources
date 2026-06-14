@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "c": "minecraft:copper_nugget",
+    "i": "minecraft:iron_ingot",
+    "s": "#minecraft:stone_tool_materials"
+  },
+  "pattern": [
+    " i ",
+    "ici",
+    "sss"
+  ],
+  "result": {
+    "id": "morelightsources:copper_brazier"
+  }
+}

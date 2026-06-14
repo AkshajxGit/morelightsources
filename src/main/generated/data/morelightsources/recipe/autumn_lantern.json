@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "minecraft:copper_nugget",
+    "l": "minecraft:lantern",
+    "p": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    "ccc",
+    "clp",
+    "ppp"
+  ],
+  "result": {
+    "id": "morelightsources:autumn_lantern"
+  }
+}

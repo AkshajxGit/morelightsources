@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "morelightsources:magnesium_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "morelightsources:magnesium_nugget"
+  }
+}

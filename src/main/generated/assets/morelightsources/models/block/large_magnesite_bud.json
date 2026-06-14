@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "morelightsources:block/large_magnesite_bud"
+  }
+}

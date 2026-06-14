@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ender_lantern": {
+      "conditions": {
+        "items": [
+          {
+            "items": "morelightsources:ender_lantern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "morelightsources:ender_lantern"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ender_lantern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "morelightsources:ender_lantern"
+    ]
+  }
+}

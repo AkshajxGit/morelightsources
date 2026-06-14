@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "morelightsources:block/autumn_lantern"
+    },
+    "hanging=true": {
+      "model": "morelightsources:block/autumn_lantern_hanging"
+    }
+  }
+}

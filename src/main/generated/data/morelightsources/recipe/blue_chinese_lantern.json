@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "d": "minecraft:blue_dye",
+    "g": "minecraft:gold_nugget"
+  },
+  "pattern": [
+    "ggg",
+    "gdg",
+    "ggg"
+  ],
+  "result": {
+    "id": "morelightsources:blue_chinese_lantern"
+  }
+}

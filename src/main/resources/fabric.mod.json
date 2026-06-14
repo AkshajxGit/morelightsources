@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "morelightsources",
+	"version": "${version}",
+	"name": "More Light Sources",
+	"description": "Adds more light sources to minecraft!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/morelightsources/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.akshaj.morelightsources.MoreLightSources"
+		],
+		"client": [
+			"dev.akshaj.morelightsources.MoreLightSourcesClient"
+		],
+		"fabric-datagen": [
+			"dev.akshaj.morelightsources.MoreLightSourcesDataGenerator"
+		],
+		"walllanterns": [
+			"dev.akshaj.morelightsources.block.custom.WallLanterns"
+		]
+	},
+	"mixins": [
+		"morelightsources.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"accessWidener": "morelightsources.accesswidener"
+}

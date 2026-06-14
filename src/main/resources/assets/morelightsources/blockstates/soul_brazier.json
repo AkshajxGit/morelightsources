@@ -1,0 +1,13 @@
+{
+  "variants":
+  {
+    "lit=true":
+    {
+      "model": "morelightsources:block/soul_brazier"
+    },
+    "lit=false":
+    {
+      "model": "morelightsources:block/brazier_off"
+    }
+  }
+}

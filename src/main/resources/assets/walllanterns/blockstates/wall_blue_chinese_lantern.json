@@ -1,0 +1,60 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "north"
+          },
+          {
+            "facing": "south"
+          },
+          {
+            "facing": "east"
+          },
+          {
+            "facing": "west"
+          }
+        ]
+      },
+      "apply": {
+        "model": "morelightsources:block/blue_chinese_lantern"
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "morelightsources:block/chinese_wall_lantern_holder"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "morelightsources:block/chinese_wall_lantern_holder",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "morelightsources:block/chinese_wall_lantern_holder",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "morelightsources:block/chinese_wall_lantern_holder",
+        "y": 270
+      }
+    }
+  ]
+}

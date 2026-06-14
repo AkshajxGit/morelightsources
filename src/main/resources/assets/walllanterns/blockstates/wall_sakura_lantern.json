@@ -1,0 +1,60 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "north"
+          },
+          {
+            "facing": "south"
+          },
+          {
+            "facing": "east"
+          },
+          {
+            "facing": "west"
+          }
+        ]
+      },
+      "apply": {
+        "model": "morelightsources:block/sakura_lantern"
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "morelightsources:block/wall_lantern_holder_sakura"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "morelightsources:block/wall_lantern_holder_sakura",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "morelightsources:block/wall_lantern_holder_sakura",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "morelightsources:block/wall_lantern_holder_sakura",
+        "y": 270
+      }
+    }
+  ]
+}

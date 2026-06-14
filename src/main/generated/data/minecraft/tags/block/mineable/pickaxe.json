@@ -1,0 +1,30 @@
+{
+  "values": [
+    "morelightsources:magnesium_ore",
+    "morelightsources:deepslate_magnesium_ore",
+    "morelightsources:magnesium_block",
+    "morelightsources:ender_lantern",
+    "morelightsources:magnesium_lantern",
+    "morelightsources:candle_lantern",
+    "morelightsources:spooky_lantern",
+    "morelightsources:cat_lantern",
+    "morelightsources:autumn_lantern",
+    "morelightsources:red_chinese_lantern",
+    "morelightsources:blue_chinese_lantern",
+    "morelightsources:sakura_lantern",
+    "morelightsources:hurricane_lantern",
+    "morelightsources:magnesium_brazier",
+    "morelightsources:ender_brazier",
+    "morelightsources:brazier",
+    "morelightsources:soul_brazier",
+    "morelightsources:copper_brazier",
+    "morelightsources:peridotite",
+    "morelightsources:dolomite",
+    "morelightsources:magnesite_block",
+    "morelightsources:budding_magnesite",
+    "morelightsources:magnesite_cluster",
+    "morelightsources:large_magnesite_bud",
+    "morelightsources:medium_magnesite_bud",
+    "morelightsources:small_magnesite_bud"
+  ]
+}

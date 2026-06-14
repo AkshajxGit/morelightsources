@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "morelightsources:ender_torch",
+    "i": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "iii",
+    "ici",
+    "iii"
+  ],
+  "result": {
+    "id": "morelightsources:ender_lantern"
+  }
+}

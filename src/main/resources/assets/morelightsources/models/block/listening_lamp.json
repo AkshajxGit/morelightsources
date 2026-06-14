@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "morelightsources:block/lantern_large_top_off",
+    "side": "morelightsources:block/lantern_large_off"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "morelightsources:block/hurricane_lantern"
+    },
+    "hanging=true": {
+      "model": "morelightsources:block/hurricane_lantern_hanging"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "morelightsources:copper_campfire",
+    "morelightsources:ender_campfire",
+    "morelightsources:magnesium_campfire"
+  ]
+}

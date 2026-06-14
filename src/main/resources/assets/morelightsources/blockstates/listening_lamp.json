@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "lit=false,powered=false": { "model": "morelightsources:block/listening_lamp" },
+    "lit=false,powered=true":  { "model": "morelightsources:block/listening_lamp" },
+    "lit=true,powered=false":  { "model": "morelightsources:block/listening_lamp_on" },
+    "lit=true,powered=true":   { "model": "morelightsources:block/listening_lamp_on" }
+  }
+}

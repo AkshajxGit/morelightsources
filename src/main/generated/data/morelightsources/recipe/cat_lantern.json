@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": "minecraft:lantern",
+    "p": "minecraft:pink_wool",
+    "w": "minecraft:white_wool"
+  },
+  "pattern": [
+    "wwp",
+    "wlp",
+    "wpp"
+  ],
+  "result": {
+    "id": "morelightsources:cat_lantern"
+  }
+}

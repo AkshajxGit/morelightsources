@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_magnesium_campfire": {
+      "conditions": {
+        "items": [
+          {
+            "items": "morelightsources:magnesium_campfire"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "morelightsources:magnesium_campfire"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_magnesium_campfire"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "morelightsources:magnesium_campfire"
+    ]
+  }
+}

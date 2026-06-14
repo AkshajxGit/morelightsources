@@ -1,0 +1,3 @@
+Bug 1: Magnesite Buds/Clusters look really big in hand.
+// Fixed Texture Bug: Magnesium Ingot look too similar to Iron Ingot and Magnesium looks dead.
+// Fixed Texture Bug: Magnesium Fire looks dead too.

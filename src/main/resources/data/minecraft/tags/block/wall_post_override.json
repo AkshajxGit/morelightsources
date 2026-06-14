@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "morelightsources:ender_torch",
+    "morelightsources:ender_wall_torch"
+  ]
+}

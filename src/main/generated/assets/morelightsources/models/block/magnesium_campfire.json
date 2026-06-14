@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_campfire",
+  "textures": {
+    "fire": "morelightsources:block/magnesium_campfire_fire",
+    "lit_log": "morelightsources:block/magnesium_campfire_log_lit"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_soul_brazier": {
+      "conditions": {
+        "items": [
+          {
+            "items": "morelightsources:soul_brazier"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "morelightsources:soul_brazier"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_soul_brazier"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "morelightsources:soul_brazier"
+    ]
+  }
+}

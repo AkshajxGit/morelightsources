@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "morelightsources:block/sakura_lantern"
+    },
+    "hanging=true": {
+      "model": "morelightsources:block/sakura_lantern_hanging"
+    }
+  }
+}

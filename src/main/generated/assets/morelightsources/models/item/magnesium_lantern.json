@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "morelightsources:item/magnesium_lantern"
+  }
+}

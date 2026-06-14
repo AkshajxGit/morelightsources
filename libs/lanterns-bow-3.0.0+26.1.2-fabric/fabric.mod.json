@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "walllanterns",
+  "version": "3.0.0",
+  "name": "Lanterns Belong on Walls",
+  "description": "Makes lanterns placeable on walls.",
+  "authors": [
+    "ThePoultryMan"
+  ],
+  "contact": {
+    "homepage": "https://github.com/ThePoultryMan/Lanterns-Belong-On-Walls"
+  },
+  "license": "MIT",
+  "icon": "assets/walllanterns/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.thepoultryman.walllanterns.fabric.WallLanternsFabric"
+    ],
+    "client": [
+      "io.github.thepoultryman.walllanterns.fabric.WallLanternsFabricClient"
+    ],
+    "walllanterns": [
+      "io.github.thepoultryman.walllanterns.fabric.VanillaLanternEntrypoint"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1",
+    "fabric-api": ">=0.145.1+26.1"
+  },
+  "mixins": [
+    {
+      "config": "walllanterns.mixins.json",
+      "environment": "*"
+    }
+  ]
+}

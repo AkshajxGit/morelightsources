@@ -1,0 +1,47 @@
+package dev.akshaj.morelightsources.block.custom;
+
+import com.mojang.serialization.MapCodec;
+import dev.akshaj.morelightsources.util.ModTags;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.tags.TagKey;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.ScheduledTickAccess;
+import net.minecraft.world.level.block.BaseFireBlock;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+
+public class EnderFireBlock extends BaseFireBlock {
+    public static final MapCodec<EnderFireBlock> CODEC = simpleCodec(EnderFireBlock::new);
+
+    public EnderFireBlock(BlockBehaviour.Properties properties) {
+        super(properties, 2.0F);
+    }
+
+    @Override
+    public MapCodec<EnderFireBlock> codec() {
+        return CODEC;
+    }
+
+    @Override
+    protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos, Direction directionToNeighbour, BlockPos neighbourPos, BlockState neighbourState, RandomSource random) {
+        return this.canSurvive(state, level, pos) ? this.defaultBlockState() : Blocks.AIR.defaultBlockState();
+    }
+
+    @Override
+    protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        return canSurviveOnBlock(level.getBlockState(pos.below()));
+    }
+
+    public static boolean canSurviveOnBlock(BlockState state) {
+        return state.is(ModTags.Blocks.ENDER_FIRE_BASE_BLOCKS);
+    }
+
+    @Override
+    protected boolean canBurn(BlockState state) {
+        return true;
+    }
+}
