@@ -1,17 +1,33 @@
 package dev.akshaj.morelightsources.datagen;
 
+import com.azure.json.models.JsonElement;
+import com.azure.json.models.JsonObject;
+import com.ibm.icu.text.Normalizer2;
 import dev.akshaj.morelightsources.block.ModBlocks;
+import dev.akshaj.morelightsources.block.custom.DyeableLampBlock;
 import dev.akshaj.morelightsources.block.custom.ListeningLampBlock;
 import dev.akshaj.morelightsources.item.ModItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
+import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
-import net.minecraft.client.data.models.model.ModelTemplates;
-import net.minecraft.client.data.models.model.TextureMapping;
-import net.minecraft.client.data.models.model.TexturedModel;
+import net.minecraft.client.data.models.blockstates.PropertyDispatch;
+import net.minecraft.client.data.models.model.*;
+import net.minecraft.client.renderer.block.dispatch.VariantMutator;
+import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.core.Direction;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+
+import java.util.Optional;
+
+import static net.minecraft.client.data.models.BlockModelGenerators.createSimpleBlock;
+import static net.minecraft.client.data.models.BlockModelGenerators.plainVariant;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricPackOutput output) {
@@ -50,6 +66,29 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createLantern(ModBlocks.RED_CHINESE_LANTERN);
         blockStateModelGenerator.createLantern(ModBlocks.BLUE_CHINESE_LANTERN);
         blockStateModelGenerator.createLantern(ModBlocks.SAKURA_LANTERN);
+        createSconce(blockStateModelGenerator, ModBlocks.SOUL_SCONCE, ModBlocks.SOUL_WALL_SCONCE, Identifier.fromNamespaceAndPath("minecraft", "block/soul_torch"), Identifier.fromNamespaceAndPath("morelightsources", "block/soul_sconce"));
+        createSconce(blockStateModelGenerator, ModBlocks.COPPER_SCONCE, ModBlocks.COPPER_WALL_SCONCE, Identifier.fromNamespaceAndPath("minecraft", "block/copper_torch"), Identifier.fromNamespaceAndPath("morelightsources", "block/copper_sconce"));
+        createSconce(blockStateModelGenerator, ModBlocks.ENDER_SCONCE, ModBlocks.ENDER_WALL_SCONCE, Identifier.fromNamespaceAndPath("morelightsources", "block/ender_torch"), Identifier.fromNamespaceAndPath("morelightsources", "block/ender_sconce"));
+        createSconce(blockStateModelGenerator, ModBlocks.MAGNESIUM_SCONCE, ModBlocks.MAGNESIUM_WALL_SCONCE, Identifier.fromNamespaceAndPath("morelightsources", "block/magnesium_torch"), Identifier.fromNamespaceAndPath("morelightsources", "block/magnesium_sconce"));
+        blockStateModelGenerator.createMultiface(ModBlocks.LIGHTWORKS_TABLE);
+    }
+
+    /**
+     * Generates blockstates and models for a custom Sconce with a specific texture.
+     *
+     * @param generator    The BlockModelGenerators instance.
+     * @param ground       The standing sconce block.
+     * @param wall         The wall-mounted sconce block.
+     * @param torchTexture The specific Identifier for the torch texture to use.
+     */
+    public final void createSconce(BlockModelGenerators generator, Block ground, Block wall, Identifier torchTexture, Identifier itemTexture) {
+        TextureMapping textures = new TextureMapping().put(TextureSlot.TORCH, new Material(torchTexture));
+        ModelTemplate sconceTemplate = new ModelTemplate(Optional.of(Identifier.fromNamespaceAndPath("morelightsources", "block/sconce_parent")), Optional.empty(), TextureSlot.TORCH);
+        ModelTemplate sconceWallTemplate = new ModelTemplate(Optional.of(Identifier.fromNamespaceAndPath("morelightsources", "block/sconce_wall_parent")), Optional.empty(), TextureSlot.TORCH);
+        generator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(ground, BlockModelGenerators.plainVariant(sconceTemplate.create(ground, textures, generator.modelOutput))));
+        PropertyDispatch<VariantMutator> rotationTorch = PropertyDispatch.modify(BlockStateProperties.HORIZONTAL_FACING).select(Direction.EAST, BlockModelGenerators.NOP).select(Direction.SOUTH, BlockModelGenerators.Y_ROT_90).select(Direction.WEST, BlockModelGenerators.Y_ROT_180).select(Direction.NORTH, BlockModelGenerators.Y_ROT_270);
+        generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(wall, BlockModelGenerators.plainVariant(sconceWallTemplate.create(wall, textures, generator.modelOutput))).with(rotationTorch));
+        generator.registerSimpleItemModel(ground, itemTexture);
     }
 
     @Override

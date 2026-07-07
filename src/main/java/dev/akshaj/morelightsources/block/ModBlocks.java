@@ -2,18 +2,22 @@ package dev.akshaj.morelightsources.block;
 
 import dev.akshaj.morelightsources.MoreLightSources;
 import dev.akshaj.morelightsources.block.custom.*;
+import dev.akshaj.morelightsources.fluid.ModFluids;
 import dev.akshaj.morelightsources.particle.ModParticles;
 import net.minecraft.core.Registry;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.StandingAndWallBlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
@@ -404,6 +408,156 @@ public class ModBlocks {
             )
     );
 
+    public static final Block WOLF_STATUE = register("wolf_statue",
+            properties -> new Block(properties
+                    .lightLevel(statex -> 12)
+                    .sound(SoundType.STONE)
+            )
+    );
+
+    public static final Block VILLAGER_STATUE = register("villager_statue",
+            properties -> new Block(properties
+                    .lightLevel(statex -> 12)
+                    .sound(SoundType.STONE)
+            )
+    );
+
+    public static final Block HORSE_STATUE = register("horse_statue",
+            properties -> new Block(properties
+                    .lightLevel(statex -> 12)
+                    .sound(SoundType.STONE)
+            )
+    );
+
+    public static final Block SCONCE = registerBlockWithoutBlockItem("sconce",
+            properties -> new TorchBlock(ParticleTypes.FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block WALL_SCONCE = registerBlockWithoutBlockItem("wall_sconce",
+            properties -> new WallTorchBlock(ParticleTypes.FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block SOUL_SCONCE = registerBlockWithoutBlockItem("soul_sconce",
+            properties -> new TorchBlock(ParticleTypes.SOUL_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block SOUL_WALL_SCONCE = registerBlockWithoutBlockItem("soul_wall_sconce",
+            properties -> new WallTorchBlock(ParticleTypes.SOUL_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block COPPER_SCONCE = registerBlockWithoutBlockItem("copper_sconce",
+            properties -> new TorchBlock(ParticleTypes.COPPER_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block COPPER_WALL_SCONCE = registerBlockWithoutBlockItem("copper_wall_sconce",
+            properties -> new WallTorchBlock(ParticleTypes.COPPER_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block ENDER_SCONCE = registerBlockWithoutBlockItem("ender_sconce",
+            properties -> new TorchBlock(ModParticles.ENDER_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block ENDER_WALL_SCONCE = registerBlockWithoutBlockItem("ender_wall_sconce",
+            properties -> new WallTorchBlock(ModParticles.ENDER_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block MAGNESIUM_SCONCE = registerBlockWithoutBlockItem("magnesium_sconce",
+            properties -> new TorchBlock(ModParticles.MAGNESIUM_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block MAGNESIUM_WALL_SCONCE = registerBlockWithoutBlockItem("magnesium_wall_sconce",
+            properties -> new WallTorchBlock(ModParticles.MAGNESIUM_FIRE_FLAME, properties
+                    .mapColor(MapColor.WOOD)
+                    .noCollision()
+                    .instabreak()
+                    .lightLevel(state -> 15)
+                    .sound(SoundType.IRON)
+            )
+    );
+
+    public static final Block RESONANCE = registerBlockWithoutBlockItem("resonance_block",
+            properties -> new LiquidBlock(ModFluids.RESONANCE, properties
+                    .mapColor(MapColor.COLOR_CYAN)
+                    .replaceable()
+                    .noCollision()
+                    .randomTicks()
+                    .strength(100.0F)
+                    .lightLevel((statex) -> 15)
+                    .pushReaction(PushReaction.DESTROY)
+                    .noLootTable()
+                    .liquid()
+                    .sound(SoundType.EMPTY)
+            )
+    );
+
+    public static final Block DYEABLE_LAMP = register("dyeable_lamp",
+            properties -> new DyeableLampBlock(properties
+                    .strength(3.5f)
+                    .sound(SoundType.GLASS)
+                    .lightLevel(state -> state.getValue(DyeableLampBlock.LIT) ? 15 : 0)
+            )
+    );
+
+    public static final Block LIGHTWORKS_TABLE = register("lightworks_table",
+            properties -> new Block(properties
+                    .sound(SoundType.GLASS)
+            )
+    );
+
     private static Block registerBlockWithoutBlockItem(String name, Function<BlockBehaviour.Properties, Block> function) {
         return Registry.register(BuiltInRegistries.BLOCK, Identifier.fromNamespaceAndPath(MoreLightSources.MOD_ID, name), function.apply(BlockBehaviour.Properties.of()
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MoreLightSources.MOD_ID, name)))));
@@ -440,5 +594,10 @@ public class ModBlocks {
         MoreLightSources.LOGGER.info("Registering Blocks for More Light Sources");
         registerTorchItem("ender_torch", ENDER_TORCH, ENDER_WALL_TORCH);
         registerTorchItem("magnesium_torch", MAGNESIUM_TORCH, MAGNESIUM_WALL_TORCH);
+        registerTorchItem("sconce", SCONCE, WALL_SCONCE);
+        registerTorchItem("soul_sconce", SOUL_SCONCE, SOUL_WALL_SCONCE);
+        registerTorchItem("copper_sconce", COPPER_SCONCE, COPPER_WALL_SCONCE);
+        registerTorchItem("ender_sconce", ENDER_SCONCE, ENDER_WALL_SCONCE);
+        registerTorchItem("magnesium_sconce", MAGNESIUM_SCONCE, MAGNESIUM_WALL_SCONCE);
     }
 }

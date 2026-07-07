@@ -3,6 +3,7 @@
   "values": [
     "morelightsources:ender_campfire",
     "morelightsources:copper_campfire",
-    "morelightsources:magnesium_campfire"
+    "morelightsources:magnesium_campfire",
+    "morelightsources:lightworks_table"
   ]
 }

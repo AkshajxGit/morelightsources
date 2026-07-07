@@ -40,7 +40,7 @@ public class ListeningLampBlock extends Block {
     @Override
     protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
         if (!level.isClientSide() && !state.is(oldState.getBlock())) {
-            level.scheduleTick(pos, this, 5);
+            level.scheduleTick(pos, this, 1);
         }
     }
 
@@ -74,7 +74,7 @@ public class ListeningLampBlock extends Block {
             }
         }
 
-        level.scheduleTick(pos, this, 5);
+        level.scheduleTick(pos, this, 1);
     }
 
     @Override

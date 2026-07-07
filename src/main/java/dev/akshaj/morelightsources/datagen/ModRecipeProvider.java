@@ -18,6 +18,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 
@@ -288,6 +289,15 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('i', Items.IRON_NUGGET)
                         .define('l', Blocks.LANTERN)
                         .unlockedBy(getHasName(Blocks.LANTERN), has(Blocks.LANTERN))
+                        .save(output);
+
+                shaped(RecipeCategory.REDSTONE, ModBlocks.DYEABLE_LAMP, 1)
+                        .pattern(" i ")
+                        .pattern("iti")
+                        .pattern(" i ")
+                        .define('i', Ingredient.of(Items.AMETHYST_SHARD, Items.PRISMARINE_SHARD, ModItems.MAGNESITE_SHARD))
+                        .define('t', Ingredient.of(Blocks.TORCH, Blocks.SOUL_TORCH, Blocks.COPPER_TORCH, Blocks.REDSTONE_TORCH, ModBlocks.ENDER_TORCH, ModBlocks.MAGNESIUM_TORCH))
+                        .unlockedBy(getHasName(ModBlocks.DYEABLE_LAMP), has(ModBlocks.DYEABLE_LAMP))
                         .save(output);
             }
         };

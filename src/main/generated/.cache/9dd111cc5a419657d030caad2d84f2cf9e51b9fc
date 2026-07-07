@@ -1,0 +1,9 @@
+// 26.1.2	-999999999-01-01T00:00:00	More Light Sources/Tags for minecraft:block
+503dacc22440c0644052fa2daafb5a3ed8ba9a5f data/minecraft/tags/block/crystal_sound_blocks.json
+6a3b2f60c18c4487c890609c0baf2c216d329c6e data/minecraft/tags/block/features_cannot_replace.json
+b0a997c42b25bde806b5f60b814e37e1342bc032 data/minecraft/tags/block/geode_invalid_blocks.json
+1a5298c2de65d26bdcdbed117d8cb064f4c00b39 data/minecraft/tags/block/inside_step_sound_blocks.json
+e050ed057f6cfd1df2c3c23eaa64a3fb732e0687 data/minecraft/tags/block/mineable/pickaxe.json
+b9430de96ab69b0c7772cd2d33aba442b2062cc7 data/minecraft/tags/block/needs_iron_tool.json
+7337a1d0b46fbcde29a5258ec898a2dc7548aeb2 data/morelightsources/tags/block/ender_fire_base_blocks.json
+d58f5109d9ab737ce0e0319658c83fa5937f7ba2 data/morelightsources/tags/block/magnesium_fire_base_blocks.json

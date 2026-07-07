@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "morelightsources:block/wall_sconce"
+    },
+    "facing=north": {
+      "model": "morelightsources:block/wall_sconce",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "morelightsources:block/wall_sconce",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "morelightsources:block/wall_sconce",
+      "y": 180
+    }
+  }
+}

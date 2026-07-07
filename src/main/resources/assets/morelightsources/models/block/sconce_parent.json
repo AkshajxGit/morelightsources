@@ -1,0 +1,130 @@
+{
+  "credit": "Created by Mickey Joe Alpha - https://YouTube.com/@MushirMickeyJoe",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "1": "morelightsources:block/sconce_bracket",
+    "2": "#torch",
+    "particle": "morelightsources:block/sconce_bracket"
+  },
+  "elements": [
+    {
+      "from": [7, 0, 5],
+      "to": [7, 12, 11],
+      "faces": {
+        "north": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "east": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "south": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "west": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "up": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "down": {"uv": [0, 0, 0, 0], "texture": "#1"}
+      }
+    },
+    {
+      "from": [5, 0, 7],
+      "to": [11, 12, 7],
+      "faces": {
+        "north": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "east": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "south": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "west": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "up": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "down": {"uv": [0, 0, 0, 0], "texture": "#1"}
+      }
+    },
+    {
+      "from": [9, 0, 5],
+      "to": [9, 12, 11],
+      "faces": {
+        "north": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "east": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "south": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "west": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "up": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "down": {"uv": [0, 0, 0, 0], "texture": "#1"}
+      }
+    },
+    {
+      "from": [5, 0, 9],
+      "to": [11, 12, 9],
+      "faces": {
+        "north": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "east": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "south": {"uv": [5, 4, 11, 16], "texture": "#1"},
+        "west": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "up": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "down": {"uv": [0, 0, 0, 0], "texture": "#1"}
+      }
+    },
+    {
+      "from": [6.99, 0.99, 6.99],
+      "to": [10.01, 2.01, 9.01],
+      "faces": {
+        "north": {"uv": [2, 0, 5, 1], "texture": "#1"},
+        "east": {"uv": [0, 0, 2, 1], "texture": "#1"},
+        "south": {"uv": [7, 0, 10, 1], "texture": "#1"},
+        "west": {"uv": [5, 0, 7, 1], "texture": "#1"},
+        "up": {"uv": [0, 0, 0, 0], "texture": "#1"},
+        "down": {"uv": [0, 0, 0, 0], "texture": "#1"}
+      }
+    },
+    {
+      "from": [7.01, 0, 7.01],
+      "to": [8.99, 10, 8.99],
+      "shade": false,
+      "faces": {
+        "north": {"uv": [7, 6, 9, 16], "texture": "#2"},
+        "east": {"uv": [7, 6, 9, 16], "texture": "#2"},
+        "south": {"uv": [7, 6, 9, 16], "texture": "#2"},
+        "west": {"uv": [7, 6, 9, 16], "texture": "#2"},
+        "up": {"uv": [7, 6, 9, 8], "texture": "#2"},
+        "down": {"uv": [7, 13, 9, 15], "texture": "#2"}
+      }
+    }
+  ],
+  "gui_light": "front",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -45, 25],
+      "translation": [2, 0.75, 1.75],
+      "scale": [0.55, 0.55, 0.55]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, -45, -25],
+      "translation": [-2.25, 0.75, -2],
+      "scale": [0.55, 0.55, 0.55]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 50],
+      "translation": [5.38, 3.2, 1.88],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -90, 0],
+      "translation": [3.63, 0.95, -3.62],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "ground": {
+      "rotation": [0, 0, 25],
+      "translation": [2.75, 2, 0],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "gui": {
+      "rotation": [30, -45, 0],
+      "translation": [0, 0, 0]
+    },
+    "head": {
+      "rotation": [0, 0, 25],
+      "translation": [5.5, 9.75, 0.25]
+    },
+    "fixed": {
+      "rotation": [0, 90, 0],
+      "translation": [0, -0.25, -14],
+      "scale": [2.01, 2.01, 2.01]
+    },
+    "on_shelf": {
+      "rotation": [0, -90, 0],
+      "translation": [0.5, 2.75, 13.75],
+      "scale": [2, 2, 2]
+    }
+  }
+}

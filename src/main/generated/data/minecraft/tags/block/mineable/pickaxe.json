@@ -13,6 +13,17 @@
     "morelightsources:blue_chinese_lantern",
     "morelightsources:sakura_lantern",
     "morelightsources:hurricane_lantern",
+    "morelightsources:listening_lamp",
+    "morelightsources:sconce",
+    "morelightsources:wall_sconce",
+    "morelightsources:soul_sconce",
+    "morelightsources:soul_wall_sconce",
+    "morelightsources:copper_sconce",
+    "morelightsources:ender_sconce",
+    "morelightsources:ender_wall_sconce",
+    "morelightsources:magnesium_sconce",
+    "morelightsources:magnesium_wall_sconce",
+    "morelightsources:copper_wall_sconce",
     "morelightsources:magnesium_brazier",
     "morelightsources:ender_brazier",
     "morelightsources:brazier",
@@ -25,6 +36,10 @@
     "morelightsources:magnesite_cluster",
     "morelightsources:large_magnesite_bud",
     "morelightsources:medium_magnesite_bud",
-    "morelightsources:small_magnesite_bud"
+    "morelightsources:small_magnesite_bud",
+    "morelightsources:wolf_statue",
+    "morelightsources:villager_statue",
+    "morelightsources:horse_statue",
+    "morelightsources:dyeable_lamp"
   ]
 }

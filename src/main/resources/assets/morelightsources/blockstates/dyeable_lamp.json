@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "color=white,lit=false": {
+      "model": "morelightsources:block/lamp_white_off"
+    },
+    "color=white,lit=true": {
+      "model": "morelightsources:block/lamp_white_on"
+    },
+    "color=orange,lit=false": {
+      "model": "morelightsources:block/lamp_orange_off"
+    },
+    "color=orange,lit=true": {
+      "model": "morelightsources:block/lamp_orange_on"
+    },
+    "color=magenta,lit=false": {
+      "model": "morelightsources:block/lamp_magenta_off"
+    },
+    "color=magenta,lit=true": {
+      "model": "morelightsources:block/lamp_magenta_on"
+    },
+    "color=light_blue,lit=false": {
+      "model": "morelightsources:block/lamp_light_blue_off"
+    },
+    "color=light_blue,lit=true": {
+      "model": "morelightsources:block/lamp_light_blue_on"
+    },
+    "color=yellow,lit=false": {
+      "model": "morelightsources:block/lamp_yellow_off"
+    },
+    "color=yellow,lit=true": {
+      "model": "morelightsources:block/lamp_yellow_on"
+    },
+    "color=lime,lit=false": {
+      "model": "morelightsources:block/lamp_lime_off"
+    },
+    "color=lime,lit=true": {
+      "model": "morelightsources:block/lamp_lime_on"
+    },
+    "color=pink,lit=false": {
+      "model": "morelightsources:block/lamp_pink_off"
+    },
+    "color=pink,lit=true": {
+      "model": "morelightsources:block/lamp_pink_on"
+    },
+    "color=gray,lit=false": {
+      "model": "morelightsources:block/lamp_gray_off"
+    },
+    "color=gray,lit=true": {
+      "model": "morelightsources:block/lamp_gray_on"
+    },
+    "color=light_gray,lit=false": {
+      "model": "morelightsources:block/lamp_light_gray_off"
+    },
+    "color=light_gray,lit=true": {
+      "model": "morelightsources:block/lamp_light_gray_on"
+    },
+    "color=cyan,lit=false": {
+      "model": "morelightsources:block/lamp_cyan_off"
+    },
+    "color=cyan,lit=true": {
+      "model": "morelightsources:block/lamp_cyan_on"
+    },
+    "color=purple,lit=false": {
+      "model": "morelightsources:block/lamp_purple_off"
+    },
+    "color=purple,lit=true": {
+      "model": "morelightsources:block/lamp_purple_on"
+    },
+    "color=blue,lit=false": {
+      "model": "morelightsources:block/lamp_blue_off"
+    },
+    "color=blue,lit=true": {
+      "model": "morelightsources:block/lamp_blue_on"
+    },
+    "color=brown,lit=false": {
+      "model": "morelightsources:block/lamp_brown_off"
+    },
+    "color=brown,lit=true": {
+      "model": "morelightsources:block/lamp_brown_on"
+    },
+    "color=green,lit=false": {
+      "model": "morelightsources:block/lamp_green_off"
+    },
+    "color=green,lit=true": {
+      "model": "morelightsources:block/lamp_green_on"
+    },
+    "color=red,lit=false": {
+      "model": "morelightsources:block/lamp_red_off"
+    },
+    "color=red,lit=true": {
+      "model": "morelightsources:block/lamp_red_on"
+    },
+    "color=black,lit=false": {
+      "model": "morelightsources:block/lamp_black_off"
+    },
+    "color=black,lit=true": {
+      "model": "morelightsources:block/lamp_black_on"
+    }
+  }
+}

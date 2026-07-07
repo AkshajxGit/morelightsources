@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "i": [
+      "minecraft:amethyst_shard",
+      "minecraft:prismarine_shard",
+      "morelightsources:magnesite_shard"
+    ],
+    "t": [
+      "minecraft:torch",
+      "minecraft:soul_torch",
+      "minecraft:copper_torch",
+      "minecraft:redstone_torch",
+      "morelightsources:ender_torch",
+      "morelightsources:magnesium_torch"
+    ]
+  },
+  "pattern": [
+    " i ",
+    "iti",
+    " i "
+  ],
+  "result": {
+    "id": "morelightsources:dyeable_lamp"
+  }
+}

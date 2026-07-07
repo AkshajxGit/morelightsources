@@ -45,8 +45,17 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.LISTENING_LAMP);
         dropSelf(ModBlocks.ENDER_TORCH);
         dropOther(ModBlocks.ENDER_WALL_TORCH, ModBlocks.ENDER_TORCH);
-        dropOther(ModBlocks.ENDER_WALL_TORCH, ModBlocks.ENDER_TORCH);
         dropSelf(ModBlocks.MAGNESIUM_BLOCK);
+        dropSelf(ModBlocks.SCONCE);
+        dropOther(ModBlocks.WALL_SCONCE, ModBlocks.SCONCE);
+        dropSelf(ModBlocks.SOUL_SCONCE);
+        dropOther(ModBlocks.SOUL_WALL_SCONCE, ModBlocks.SOUL_SCONCE);
+        dropSelf(ModBlocks.COPPER_SCONCE);
+        dropOther(ModBlocks.COPPER_WALL_SCONCE, ModBlocks.COPPER_SCONCE);
+        dropSelf(ModBlocks.ENDER_SCONCE);
+        dropOther(ModBlocks.ENDER_WALL_SCONCE, ModBlocks.ENDER_SCONCE);
+        dropSelf(ModBlocks.MAGNESIUM_SCONCE);
+        dropOther(ModBlocks.MAGNESIUM_WALL_SCONCE, ModBlocks.MAGNESIUM_SCONCE);
         add(ModBlocks.MAGNESIUM_ORE, block -> createOreDrop(block, ModItems.RAW_MAGNESIUM));
         add(ModBlocks.DEEPSLATE_MAGNESIUM_ORE, block -> createOreDrop(block, ModItems.RAW_MAGNESIUM));
         dropSelf(ModBlocks.PERIDOTITE);
@@ -65,5 +74,10 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
                                 .apply(ApplyBonusCount.addOreBonusCount(registries.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FORTUNE)))
                 )
         ));
+        dropSelf(ModBlocks.WOLF_STATUE);
+        dropSelf(ModBlocks.VILLAGER_STATUE);
+        dropSelf(ModBlocks.HORSE_STATUE);
+        dropSelf(ModBlocks.DYEABLE_LAMP);
+        dropSelf(ModBlocks.LIGHTWORKS_TABLE);
     }
 }

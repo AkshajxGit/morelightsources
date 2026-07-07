@@ -56,6 +56,16 @@ public class ModItemGroups {
                         entries.accept(ModBlocks.SAKURA_LANTERN);
                         entries.accept(ModBlocks.HURRICANE_LANTERN);
                         entries.accept(ModBlocks.LISTENING_LAMP);
+                        entries.accept(ModBlocks.WOLF_STATUE);
+                        entries.accept(ModBlocks.VILLAGER_STATUE);
+                        entries.accept(ModBlocks.HORSE_STATUE);
+                        entries.accept(ModBlocks.SCONCE);
+                        entries.accept(ModBlocks.SOUL_SCONCE);
+                        entries.accept(ModBlocks.COPPER_SCONCE);
+                        entries.accept(ModBlocks.ENDER_SCONCE);
+                        entries.accept(ModBlocks.MAGNESIUM_SCONCE);
+                        entries.accept(ModBlocks.DYEABLE_LAMP);
+                        entries.accept(ModItems.RESONANCE_BUCKET);
                     })
                     .build()
     );

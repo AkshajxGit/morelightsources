@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dyeable_lamp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "morelightsources:dyeable_lamp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "morelightsources:dyeable_lamp"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dyeable_lamp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "morelightsources:dyeable_lamp"
+    ]
+  }
+}

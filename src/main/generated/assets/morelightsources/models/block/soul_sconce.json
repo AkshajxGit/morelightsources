@@ -1,0 +1,6 @@
+{
+  "parent": "morelightsources:block/sconce_parent",
+  "textures": {
+    "torch": "minecraft:block/soul_torch"
+  }
+}
